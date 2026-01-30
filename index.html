@@ -1,1 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fang Game Shop | MLBB Top-Up</title>
 
+<style>
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#0b0b0b;
+  color:#fff;
+}
+
+/* 🔔 Notification bar */
+.notice-bar{
+  background:#ff1e1e;
+  color:#fff;
+  text-align:center;
+  padding:10px;
+  font-size:14px;
+  font-weight:bold;
+}
+
+/* Header */
+header{
+  background:#000;
+  padding:15px;
+  text-align:center;
+  border-bottom:1px solid #222;
+}
+header h1{
+  margin:0;
+  color:#ff1e1e;
+}
+
+/* Cards */
+.container{
+  padding:20px;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+.card{
+  background:#151515;
+  border-radius:14px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 0 10px rgba(255,0,0,.2);
+}
+.card h3{
+  color:#ff3b3b;
+}
+.card button{
+  margin-top:10px;
+  padding:10px 15px;
+  background:#ff1e1e;
+  border:none;
+  color:#fff;
+  border-radius:8px;
+  font-size:14px;
+  cursor:pointer;
+}
+.card button:hover{
+  background:#d90000;
+}
+
+/* QR box */
+#qrBox{
+  display:none;
+  text-align:center;
+  padding:20px;
+}
+#qrBox img{
+  max-width:220px;
+  border-radius:12px;
+}
+
+/* WhatsApp button */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#fff;
+  padding:14px 18px;
+  border-radius:50px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 0 10px rgba(0,0,0,.4);
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:15px;
+  background:#000;
+  border-top:1px solid #222;
+  font-size:12px;
+  color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔔 ADMIN EDIT THIS TEXT -->
+<div class="notice-bar">
+🔥 New MLBB Accounts Available | Instant Manual Top-Up | Fang Game Shop
+</div>
+
+<header>
+  <h1>FANG GAME SHOP</h1>
+  <p>MLBB Diamonds • Manual & Trusted</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>₹20 Package</h3>
+    <p>Small Recharge</p>
+    <button onclick="showQR(20)">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <h3>₹50 Package</h3>
+    <p>Quick Top-Up</p>
+    <button onclick="showQR(50)">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <h3>₹100 Package</h3>
+    <p>Best Value</p>
+    <button onclick="showQR(100)">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <h3>Region Check</h3>
+    <p>Check MLBB Region</p>
+    <button onclick="location.href='https://wa.me/919707570170'">Chat Now</button>
+  </div>
+
+</div>
+
+<!-- QR Section -->
+<div id="qrBox">
+  <h2 id="qrText"></h2>
+  <img src="https://i.imgur.com/REPLACE_QR.png">
+  <p>Pay & upload screenshot in form</p>
+  <a href="https://forms.gle/REPLACE_FORM" style="color:#ff1e1e">Submit Payment Proof</a>
+</div>
+
+<!-- WhatsApp Chat -->
+<a class="whatsapp" href="https://wa.me/919707570170?text=Hi%20Fang%20Game%20Shop">
+Chat Support
+</a>
+
+<footer>
+© 2026 Fang Game Shop • Owner & Admin<br>
+Not affiliated with Moonton • Manual delivery 5–30 mins
+</footer>
+
+<script>
+function showQR(amount){
+  document.getElementById("qrBox").style.display="block";
+  document.getElementById("qrText").innerText =
+    "Pay ₹" + amount + " using QR below";
+  window.scrollTo(0,document.body.scrollHeight);
+}
+</script>
+
+</body>
+</html>
